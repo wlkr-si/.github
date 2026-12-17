@@ -4,7 +4,13 @@ These are defaults for WLKR.SI projects. Existing project instructions, licenses
 
 ## A useful front door
 
-A README says what the project does, shows a real example and gives the shortest working start. Name platform requirements and current limitations. Link documentation, issue reporting and the actual license. Use the [WLKR.SI family badge](https://wlkr.si/brand) while retaining the project's own identity.
+A README says what the project does, shows a real example and gives the shortest working start. Name platform requirements and current limitations. Link documentation, issue reporting and the actual license.
+
+Place this badge directly below the title in every WLKR.SI project README.
+
+```markdown
+[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
+```
 
 ## Small changes with evidence
 
