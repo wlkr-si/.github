@@ -34,6 +34,10 @@ Use existing infrastructure and the project's documented release process. Save t
 
 ## Design with intent
 
+Start with the [WLKR.SI board](https://board.wlkr.si). It holds the look, references, logos and glass tools. Agents should read [its guide](https://board.wlkr.si/guide.md) before designing anything. Build interfaces from [wlkr/ui](https://ui.wlkr.si).
+
+The board grows with time. When a project turns up a reference, an object or a lesson worth keeping, propose it to Shane, then add it to [wlkr-si/board](https://github.com/wlkr-si/board) once they approve.
+
 Use the existing brand and components. Make the primary action obvious. Keep layouts useful on a phone, with a keyboard and with reduced motion. Cut copy that repeats the layout. Use real examples; do not present mock data or planned features as working products.
 
 ## Honest maintenance
