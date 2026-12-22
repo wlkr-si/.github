@@ -1,7 +1,7 @@
 <a href="https://wlkr.si">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wlkr-si/.github/main/profile/assets/wlkr-si-lockup-dark.svg">
-    <img alt="WLKR.SI" src="https://raw.githubusercontent.com/wlkr-si/.github/main/profile/assets/wlkr-si-lockup-light.svg" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wlkr-si/.github/main/profile/assets/wlkr-si-name-dark.svg">
+    <img alt="WLKR.SI" src="https://raw.githubusercontent.com/wlkr-si/.github/main/profile/assets/wlkr-si-name-light.svg" width="280">
   </picture>
 </a>
 

@@ -1,12 +1,10 @@
 # Organisation presentation
 
-Use **WLKR.SI**, the `wlkr-si` handle and [wlkr.si](https://wlkr.si) as the studio home. Keep the linked Open Lens wordmark and existing project directory in the organisation profile.
+Use **WLKR.SI**, the `wlkr-si` handle and [wlkr.si](https://wlkr.si) as the studio home. Keep the linked cut glass name and existing project directory in the organisation profile.
 
 ## Avatar
 
-[Use the approved avatar PNG](../profile/assets/wlkr-si-avatar.png): a 512×512 Open Lens mark, copied without alteration from the [published site icon](https://wlkr.si/icon-site-light-512.png). Preserve the artwork and proportions.
-
-The file is 15,986 bytes, SHA-256 `3011c29f8a08fb5ba42e3d258e30de7b70a308d272f7b43d548e986278488027`. Its bytes match the site's published build receipt.
+[Use the approved avatar PNG](../profile/assets/wlkr-si-avatar.png): the WLKR.SI symbol in clear glass on white, 1080×1080. Preserve the artwork and proportions.
 
 ## Featured repositories
 
