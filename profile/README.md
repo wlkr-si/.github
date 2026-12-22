@@ -5,15 +5,15 @@
   </picture>
 </a>
 
-[Explore the studio](https://wlkr.si) · [Projects](https://wlkr.si/work) · [Principles](https://wlkr.si/principles) · [Contribute](https://wlkr.si/contribute)
+[WLKR.SI](https://wlkr.si) · [Contribute](https://github.com/wlkr-si/.github/blob/main/CONTRIBUTING.md)
 
 Open-source tools for all. WLKR.SI is an independent software studio.
 
 | Project | What it does | Start here |
 | --- | --- | --- |
-| [wlkr/ui](https://wlkr.si/ui) | React components and design foundations. | [Component registry](https://ui.wlkr.si) |
-| [Bach Bench](https://wlkr.si/bach-bench) | A listening gallery and analysis of 15-second pieces composed by AI models. | [Gallery](https://bach.wlkr.si/gallery/) · [Data and method](https://github.com/wlkr-si/bach-vault) |
-| [paletteWOW](https://wlkr.si/palettewow) | Generate, adjust, share, and export color palettes. | [Source](https://github.com/scwlkr/paletteWOW) |
+| [wlkr/ui](https://ui.wlkr.si) | React components and design foundations. | [Component registry](https://ui.wlkr.si) |
+| [Bach Bench](https://bach.wlkr.si/gallery/) | A listening gallery and analysis of 15-second pieces composed by AI models. | [Gallery](https://bach.wlkr.si/gallery/) · [Data and method](https://github.com/wlkr-si/bach-vault) |
+| [paletteWOW](https://github.com/scwlkr/paletteWOW) | Generate, adjust, share, and export color palettes. | [Source](https://github.com/scwlkr/paletteWOW) |
 
 Projects live here and in [Shane’s workshop](https://github.com/scwlkr). Each repository sets its own license, release status and support scope.
 
