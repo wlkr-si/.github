@@ -8,7 +8,7 @@ A README says what the project does, shows a real example and gives the shortest
 
 ## One footer
 
-Every page of every WLKR.SI project ends with the [Site footer](https://ui.wlkr.si/components/site-footer) from wlkr/ui: the name, then ©year WLKR.SI · GitHub · X, and nothing else. GitHub goes to the project's repository when it is public, otherwise to the studio. Never write "Part of WLKR.SI", and put no studio badge in a README.
+Every page of every WLKR.SI project ends with the [Site footer](https://ui.wlkr.si/components/site-footer) from wlkr/ui: the name, then ©year WLKR.SI · GitHub · X, and nothing else. GitHub goes to the project's repository when it is public, otherwise to the studio. The app or page fills the first screen and the footer sits below the fold, so nobody lands on it. Never write "Part of WLKR.SI", and put no studio badge in a README.
 
 ## Small changes with evidence
 
