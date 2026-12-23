@@ -15,4 +15,4 @@ The organisation profile and default contribution files for [WLKR.SI](https://wl
 
 Repositories use these community defaults when they do not supply their own. A project's own instructions and license take precedence. The profile uses the cut glass name from the [studio brand suite](https://wlkr.si/brand).
 
-Find software in the [public repositories](https://github.com/orgs/wlkr-si/repositories). Check an organisation's public entry points with [studio-check](https://github.com/wlkr-si/studio-check).
+Find software in the [public repositories](https://github.com/orgs/wlkr-si/repositories).
