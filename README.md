@@ -1,7 +1,5 @@
 # WLKR.SI shared standards
 
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-
 The organisation profile and default contribution files for [WLKR.SI](https://wlkr.si).
 
 - [Studio profile](profile/README.md)

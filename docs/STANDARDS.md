@@ -6,11 +6,9 @@ These are defaults for WLKR.SI projects. Existing project instructions, licenses
 
 A README says what the project does, shows a real example and gives the shortest working start. Name platform requirements and current limitations. Link documentation, issue reporting and the actual license.
 
-Place this badge directly below the title in every WLKR.SI project README.
+## One footer
 
-```markdown
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-```
+Every page of every WLKR.SI project ends with the [Site footer](https://ui.wlkr.si/components/site-footer) from wlkr/ui: the name, then ©year WLKR.SI · GitHub · X, and nothing else. GitHub goes to the project's repository when it is public, otherwise to the studio. Never write "Part of WLKR.SI", and put no studio badge in a README.
 
 ## Small changes with evidence
 
