@@ -6,7 +6,7 @@ The organisation profile and default contribution files for [WLKR.SI](https://wl
 - [Contribution guide](CONTRIBUTING.md)
 - [Working together](CODE_OF_CONDUCT.md)
 - [Studio standards](docs/STANDARDS.md)
-- [WLKR.SI board](https://board.wlkr.si): how our work looks and feels, with a [guide for agents](https://board.wlkr.si/guide.md) and [its repository](https://github.com/wlkr-si/board)
+- [Prism](https://board.wlkr.si): the WLKR.SI design system, how our work looks and feels, with a [guide for agents](https://board.wlkr.si/guide.md) and [its repository](https://github.com/wlkr-si/board)
 - [Organisation presentation](docs/ORG_PROFILE.md)
 - [Support guide](SUPPORT.md)
 - [Security reporting](SECURITY.md)

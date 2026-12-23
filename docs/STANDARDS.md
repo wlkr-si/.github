@@ -30,9 +30,11 @@ Use existing infrastructure and the project's documented release process. Save t
 
 ## Design with intent
 
-Start with the [WLKR.SI board](https://board.wlkr.si). It holds the look, references, logos and glass tools. Agents should read [its guide](https://board.wlkr.si/guide.md) before designing anything. Build interfaces from [wlkr/ui](https://ui.wlkr.si).
+Prism is the WLKR.SI design system. It is a taste and a feeling more than a set of rules, and it lives on [its board](https://board.wlkr.si) with references, logos and tools. Agents should read [its guide](https://board.wlkr.si/guide.md) before designing anything. Build interfaces from [wlkr/ui](https://ui.wlkr.si), the framework Prism is built with.
 
-The board grows with time. When a project turns up a reference, an object or a lesson worth keeping, propose it to Shane, then add it to [wlkr-si/board](https://github.com/wlkr-si/board) once they approve.
+The name does not mean glass. Give each app a nice icon that suits it, and use glass only when the product gives a reason to.
+
+Every project should leave Prism better than it found it. When one turns up a reference, an object or a lesson worth keeping, propose it to Shane, then add it to [wlkr-si/board](https://github.com/wlkr-si/board) once they approve.
 
 Use the existing brand and components. Make the primary action obvious. Keep layouts useful on a phone, with a keyboard and with reduced motion. Cut copy that repeats the layout. Use real examples; do not present mock data or planned features as working products.
 
