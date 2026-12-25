@@ -30,7 +30,9 @@ Use existing infrastructure and the project's documented release process. Save t
 
 ## Design with intent
 
-Prism is the WLKR.SI design system. It is a taste and a feeling more than a set of rules, and it lives on [its board](https://board.wlkr.si) with references, logos and tools. Agents should read [its guide](https://board.wlkr.si/guide.md) before designing anything. Build interfaces from [wlkr/ui](https://ui.wlkr.si), the framework Prism is built with.
+Start at [wlkr.si/brand](https://wlkr.si/brand). It says what every project keeps, how a project chooses its look, and which logo to use.
+
+Prism is the WLKR.SI design system: how the studio look feels. It lives on [its board](https://board.wlkr.si), and agents should read [its guide](https://board.wlkr.si/guide.md) before designing in that look. Build those interfaces from [wlkr/ui](https://ui.wlkr.si). A project with its own world writes its look in a `DESIGN.md` at its root, in the format [create-design-md](https://github.com/ibelick/skills/blob/main/skills/create-design-md/SKILL.md) writes.
 
 The name does not mean glass. Give each app a nice icon that suits it, and use glass only when the product gives a reason to.
 
