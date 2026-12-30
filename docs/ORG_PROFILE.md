@@ -1,6 +1,6 @@
 # Organisation presentation
 
-Use **WLKR.SI**, the `wlkr-si` handle and [wlkr.si](https://wlkr.si) as the studio home. Keep the linked cut glass name and existing project directory in the organisation profile.
+Use **WLKR.SI**, the `wlkr-si` handle and [wlkr.si](https://wlkr.si) as the studio home. Keep the linked cut glass name and eyisting project directory in the organisation profile.
 
 ## Avatar
 

@@ -8,7 +8,7 @@ A README says what the project does, shows a real example and gives the shortest
 
 ## One footer
 
-Every page of every WLKR.SI project ends with the [Site footer](https://ui.wlkr.si/components/site-footer) from wlkr/ui: the name, then ©year WLKR.SI · GitHub · X, and nothing else. GitHub goes to the project's repository when it is public, otherwise to the studio. The app or page fills the first screen and the footer sits below the fold, so nobody lands on it. Never write "Part of WLKR.SI", and put no studio badge in a README.
+Every page of every WLKR.SI project ends with the [Site footer](https://wlkr.si/prism/web/components/site-footer) from Prism: the name, then ©year WLKR.SI · GitHub · X, and nothing else. GitHub goes to the project's repository when it is public, otherwise to the studio. The app or page fills the first screen and the footer sits below the fold, so nobody lands on it. Never write "Part of WLKR.SI", and put no studio badge in a README.
 
 ## Small changes with evidence
 
@@ -16,13 +16,13 @@ Keep each change focused and reversible. Check behavior that could break, includ
 
 ## Checks you can run
 
-Start from the repository root and follow its README to install the pinned tools and dependencies. This public workflow runs for pull requests and changes to `main`:
+Start from the folder the table names and follow the repository's README to install the pinned tools and dependencies. This public workflow runs for pull requests and changes to `main`:
 
 | Project | Local check | Runtime checked in CI | Results and exact workflow |
 | --- | --- | --- | --- |
-| [wlkr/ui](https://github.com/wlkr-si/ui) | `pnpm release:check` | Node 26.8.2, pnpm 11.15.0 | [Latest runs](https://github.com/wlkr-si/ui/actions/workflows/release-check.yml) · [Verified definition](https://github.com/wlkr-si/ui/blob/b4e5f27bd19d913846a32af0db98fc748f749648/.github/workflows/release-check.yml) |
+| [Prism](https://github.com/wlkr-si/prism) | `pnpm release:check` in `web/` | Node 26.8.2, pnpm 11.15.0 | [Latest runs](https://github.com/wlkr-si/prism/actions/workflows/release-check.yml) · [Workflow](https://github.com/wlkr-si/prism/blob/main/.github/workflows/release-check.yml) |
 
-The linked definition was verified against a successful `main` run on November 12, 2026. Open the latest run for its current result. Application deployments use their own live checks and undo process; a successful source workflow does not publish a release. Keep this table aligned when a project's documented checks change.
+Open the latest run for its current result. Application deployments use their own live checks and undo process; a successful source workflow does not publish a release. Keep this table aligned when a project's documented checks change.
 
 ## Ship, then check
 
@@ -30,15 +30,7 @@ Use existing infrastructure and the project's documented release process. Save t
 
 ## Design with intent
 
-Start at [wlkr.si/brand](https://wlkr.si/brand). It says what every project keeps, how a project chooses its look, and which logo to use.
-
-Prism is the WLKR.SI design system: how the studio look feels. It lives on [its board](https://board.wlkr.si), and agents should read [its guide](https://board.wlkr.si/guide.md) before designing in that look. Build those interfaces from [wlkr/ui](https://ui.wlkr.si). A project with its own world writes its look in a `DESIGN.md` at its root, in the format [create-design-md](https://github.com/ibelick/skills/blob/main/skills/create-design-md/SKILL.md) writes.
-
-The name does not mean glass. Give each app a nice icon that suits it, and use glass only when the product gives a reason to.
-
-Every project should leave Prism better than it found it. When one turns up a reference, an object or a lesson worth keeping, propose it to Shane, then add it to [wlkr-si/board](https://github.com/wlkr-si/board) once they approve.
-
-Use the existing brand and components. Make the primary action obvious. Keep layouts useful on a phone, with a keyboard and with reduced motion. Cut copy that repeats the layout. Use real examples; do not present mock data or planned features as working products.
+Use the Prism design system at [wlkr.si/prism](https://wlkr.si/prism). It says what every project keeps, how one chooses its look, and where the parts and the logo are. wlkr/ui is another name for the same thing. When a project turns up something that belongs in Prism, show Shane, then add it once they say yes.
 
 ## Honest maintenance
 
